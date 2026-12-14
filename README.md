@@ -16,4 +16,5 @@ sales, a Power BI dashboard, and an AI agent that answers store-manager question
 Python (pandas) · SQL · Power BI · Excel · Git · LLMs / RAG
 
 ### 📫 Contact
-[LinkedIn](your-link) · your-email
+[LinkedIn](your-link) · shacharlaria324@gmail.com
+
